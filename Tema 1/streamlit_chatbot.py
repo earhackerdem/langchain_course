@@ -14,3 +14,11 @@ chat_model = ChatOpenAI(
     model='gpt-4o-mini',
     temperature=0.5,
     api_key=os.getenv("OPENAI_API_KEY"))
+
+
+
+#Inicializar el historial de mensajes
+
+if "mensajes" not in st.session_state:
+    st.session_state.mensajes = []
+
